@@ -5,3 +5,7 @@ matplotlib
 openpyxl
 statsmodels
 catboost
+hierarchicalforecast
+scikit-learn
+statsforecast
+sktime
